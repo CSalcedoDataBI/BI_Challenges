@@ -285,6 +285,8 @@ Have a new challenge or solution? We welcome contributions!
 - 💼 **LinkedIn:** [Cristobal Salcedo](https://www.linkedin.com/in/cristobal-salcedo)
 - 🐛 **Issues:** [GitHub Issues](https://github.com/CSalcedoDataBI/BI_Challenges/issues)
 
+**Did this help you?** Tell me what worked and what did not: [open an issue](https://github.com/CSalcedoDataBI/BI_Challenges/issues/new/choose). Spanish is welcome too.
+
 ---
 
 ## 📚 Resources
